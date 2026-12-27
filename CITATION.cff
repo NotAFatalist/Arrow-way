@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Arrow-way — a 2D platformer in Python and Pygame"
+authors:
+  - name: NotAFatalist
+repository-code: "https://github.com/NotAFatalist/Arrow-way"
+url: "https://github.com/NotAFatalist/Arrow-way"
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT
